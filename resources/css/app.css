@@ -1,0 +1,8 @@
+/* Puedes sobreescribir variables antes de importar */
+:root {
+  --primary: #0a5aa3;
+  --secondary: #39c0ed;
+}
+
+/* Import Bootstrap CSS instead of SCSS */
+@import url("bootstrap/dist/css/bootstrap.min.css");
